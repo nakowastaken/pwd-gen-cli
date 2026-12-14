@@ -1,0 +1,6 @@
+# compiled binary
+pwd-gen-sh
+pwd-gen.exe
+
+# logs
+*.log
